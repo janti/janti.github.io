@@ -16,8 +16,7 @@
   }
   let saved = null;
   try { saved = localStorage.getItem("lang"); } catch (_) {}
-  const browserLang = (navigator.language || "fi").toLowerCase().startsWith("fi") ? "fi" : "en";
-  setLang(saved === "fi" || saved === "en" ? saved : browserLang);
+  setLang(saved === "fi" || saved === "en" ? saved : "en");
   document.getElementById("langToggle").addEventListener("click", () => {
     setLang(root.dataset.lang === "fi" ? "en" : "fi");
   });
