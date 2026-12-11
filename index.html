@@ -235,38 +235,59 @@
           </div>
         </div>
       </article>
+
+      <!-- RISKFLOW -->
+      <article class="feature feature--app reveal" style="--accent:#2bb3a6">
+        <div class="feature-media">
+          <button class="media-main" data-gallery="riskflow" data-index="0" type="button" aria-label="Open image gallery">
+            <img src="assets/img/riskflow-dashboard-dark.webp" alt="RiskFlow administrator overview in dark mode: KPI cards and a 5×5 residual risk matrix" loading="lazy">
+          </button>
+          <div class="thumbs">
+            <button data-gallery="riskflow" data-index="1" type="button"><img src="assets/img/riskflow-dashboard.webp" alt="Administrator overview in light mode" loading="lazy"></button>
+            <button data-gallery="riskflow" data-index="2" type="button"><img src="assets/img/riskflow-risk-register.webp" alt="Risk register filtered to cyber risks with inherent and residual ratings" loading="lazy"></button>
+            <button data-gallery="riskflow" data-index="3" type="button"><img src="assets/img/riskflow-modules.webp" alt="Modules: tenant admins enable modules granted by the platform" loading="lazy"></button>
+            <button data-gallery="riskflow" data-index="4" type="button"><img src="assets/img/riskflow-audit-log.webp" alt="Immutable, paginated audit log" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="feature-body">
+          <p class="tag-row"><span class="pill pill-accent">SaaS · B2B</span><span class="pill">2026</span></p>
+          <h3>RiskFlow</h3>
+          <p class="tagline"><span data-l="fi">Riskienhallinta, jota koko organisaatio oikeasti käyttää.</span><span data-l="en">Risk management your whole organization will actually use.</span></p>
+          <p>
+            <span data-l="fi">Tunnista, arvioi, käsittele ja raportoi riskit yhdessä vuokralaisittain eristetyssä työtilassa – lattiatasolta johtoryhmään. Työturvallisuus-, kyber-, compliance- ja talousriskit kulkevat saman yksinkertaisen polun: tunnista → arvioi → käsittele → seuraa → raportoi.</span>
+            <span data-l="en">Identify, assess, treat and report risks in one tenant-isolated workspace, from the shop floor to the boardroom. Safety, cyber, compliance and finance risks all follow the same simple flow: identify → assess → treat → follow up → report.</span>
+          </p>
+          <p class="note">
+            <span data-l="fi">Jokainen vuokralainen on PostgreSQL:n rivitason suojauksen (RLS), tarkistetun jäsenyyden ja oletuksena kieltävien oikeuksien takana. Muuttumaton audit-loki, hyväksynnät tehtävien eriyttämisellä sekä ISO 31000-, ISO 45001-, ISO/IEC 27001- ja NIST CSF 2.0 -ohjeistus suoraan lomakkeen vieressä.</span>
+            <span data-l="en">Every tenant lives behind PostgreSQL row-level security, verified membership and default-deny permissions. Append-only audit log, approvals with separation of duties, and ISO 31000, ISO 45001, ISO/IEC 27001 and NIST CSF 2.0 guidance right next to the form.</span>
+          </p>
+          <ul class="facts">
+            <li><b>5×5</b><span data-l="fi">versioitu riskimatriisi</span><span data-l="en">versioned risk matrix</span></li>
+            <li><b>RLS</b><span data-l="fi">tenant-eristys</span><span data-l="en">tenant isolation</span></li>
+            <li><b>FI · SV · EN</b><span data-l="fi">vaalea &amp; tumma teema</span><span data-l="en">light &amp; dark theme</span></li>
+          </ul>
+          <ul class="chips"><li>Next.js</li><li>React 19</li><li>TypeScript</li><li>PostgreSQL 16</li><li>Turborepo</li></ul>
+          <div class="links">
+            <a class="btn btn-primary" href="https://github.com/janti/risk-flow" target="_blank" rel="noopener"><span data-l="fi">Katso GitHubissa</span><span data-l="en">View on GitHub</span> ↗</a>
+          </div>
+        </div>
+      </article>
     </section>
 
     <!-- MORE PROJECTS -->
     <section class="section" id="more">
       <header class="section-head reveal">
         <p class="kicker">02 — <span data-l="fi">Lisää projekteja</span><span data-l="en">More projects</span></p>
-        <h2><span data-l="fi">Sovellukset, data &amp; tekoäly</span><span data-l="en">Apps, data &amp; AI</span></h2>
+        <h2><span data-l="fi">Pienemmät projektit</span><span data-l="en">Smaller projects</span></h2>
       </header>
 
       <div class="filters reveal" role="tablist">
         <button class="filter is-active" data-filter="all" type="button"><span data-l="fi">Kaikki</span><span data-l="en">All</span></button>
         <button class="filter" data-filter="game" type="button"><span data-l="fi">Pelit</span><span data-l="en">Games</span></button>
-        <button class="filter" data-filter="app" type="button"><span data-l="fi">Sovellukset</span><span data-l="en">Apps</span></button>
         <button class="filter" data-filter="data" type="button"><span data-l="fi">Data &amp; ML</span><span data-l="en">Data &amp; ML</span></button>
       </div>
 
       <div class="grid">
-        <article class="card reveal" data-cat="app" style="--c1:#5b8cff;--c2:#1b2a6b">
-          <div class="card-art"><span class="emoji">🛡️</span><span class="metric">SaaS</span></div>
-          <div class="card-body">
-            <h3>RiskFlow</h3>
-            <p>
-              <span data-l="fi">Monivuokralainen riskienhallintasovellus yrityksille: riskirekisteri, versioitu 3×3/5×5-pisteytys, toimenpiteet, dashboardit, CSV/PDF-vienti ja audit-loki. Pilottivalmis MVP 12 sprintissä.</span>
-              <span data-l="en">Multi-tenant enterprise risk management: risk register, versioned 3×3/5×5 scoring, treatments, dashboards, CSV/PDF export and audit log. A pilot-ready MVP in 12 sprints.</span>
-            </p>
-            <ul class="chips chips-sm"><li>TypeScript</li><li>Turborepo</li><li>PostgreSQL</li></ul>
-          </div>
-          <div class="card-links">
-            <a href="https://github.com/janti/risk-flow" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
-
         <article class="card reveal" data-cat="game" style="--c1:#2ec4b6;--c2:#0f6b8f">
           <div class="card-art"><span class="emoji">🚁</span><span class="live">● Live</span></div>
           <div class="card-body">
@@ -335,7 +356,7 @@
         </div>
         <div class="stack-card reveal">
           <h3><span data-l="fi">Backend &amp; data</span><span data-l="en">Backend &amp; data</span></h3>
-          <ul class="chips"><li>Python</li><li>PostgreSQL</li><li>Turborepo</li><li>OpenAI API</li><li>i18n</li></ul>
+          <ul class="chips"><li>Python</li><li>PostgreSQL</li><li>Row-level security</li><li>Turborepo</li><li>OpenAI API</li><li>i18n</li></ul>
         </div>
         <div class="stack-card reveal">
           <h3><span data-l="fi">Laatu &amp; tekoäly</span><span data-l="en">Quality &amp; AI</span></h3>

@@ -372,6 +372,9 @@ h2 { font-size: clamp(36px, 5vw, 64px); line-height: 1.02; font-weight: 800; }
 .chips-sm li { font-size: 12px; padding: 6px 9px; }
 .links { display: flex; gap: 12px; flex-wrap: wrap; }
 
+/* app screenshots: keep the top of the UI visible */
+.feature--app .media-main img, .feature--app .thumbs img { object-position: top left; }
+
 /* Nutti Math */
 .media-link { display: block; position: relative; cursor: pointer; }
 .play-badge {
