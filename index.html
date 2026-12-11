@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="fi" data-lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jani · Pelit ja sovellukset</title>
+  <meta name="description" content="Jani – itsenäinen peli- ja sovelluskehittäjä Suomesta. Pelejä, hyödyllisiä sovelluksia ja interaktiivisia digitaalisia kokemuksia.">
+  <meta property="og:title" content="Jani · Games & Apps">
+  <meta property="og:description" content="Independent game & app developer from Finland.">
+  <meta property="og:image" content="https://janti.github.io/assets/img/war-hill-hill.webp">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0e0f12">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <canvas id="pixels" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top" aria-label="Etusivu">
+      <span class="logo-mark">JT</span>
+      <span class="logo-text">Jani</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#work"><span data-l="fi">Projektit</span><span data-l="en">Work</span></a>
+      <a href="#more"><span data-l="fi">Lisää</span><span data-l="en">More</span></a>
+      <a href="#stack"><span data-l="fi">Osaaminen</span><span data-l="en">Stack</span></a>
+      <a href="#about"><span data-l="fi">Tietoa</span><span data-l="en">About</span></a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Vaihda kieli / Switch language">
+        <span class="lt-fi">FI</span><span class="lt-sep">/</span><span class="lt-en">EN</span>
+      </button>
+      <a class="btn btn-small" href="https://github.com/janti" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">
+          <span class="dot"></span>
+          <span data-l="fi">Itsenäinen peli- ja sovelluskehittäjä · Suomi</span>
+          <span data-l="en">Independent game &amp; app developer · Finland</span>
+        </p>
+        <h1 class="reveal">
+          <span data-l="fi">Pelejä, sovelluksia<br>ja <em>interaktiivisia</em><br>kokemuksia.</span>
+          <span data-l="en">Games, useful apps<br>&amp; <em>interactive</em><br>experiences.</span>
+        </h1>
+        <p class="lead reveal">
+          <span data-l="fi">Olen Jani. Rakennan selaimessa ja työpöydällä toimivia pelejä, joiden säännöt ovat deterministisiä ja testattuja – sekä sovelluksia, joista on oikeasti hyötyä.</span>
+          <span data-l="en">I'm Jani. I build browser and desktop games with deterministic, fully tested rules – and applications that are genuinely useful.</span>
+        </p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#work"><span data-l="fi">Katso projektit</span><span data-l="en">See the work</span> ↓</a>
+          <a class="btn btn-ghost" href="https://github.com/janti" target="_blank" rel="noopener">github.com/janti ↗</a>
+        </div>
+        <dl class="stats reveal">
+          <div><dt class="count" data-to="12">0</dt><dd><span data-l="fi">julkista repoa</span><span data-l="en">public repos</span></dd></div>
+          <div><dt class="count" data-to="4">0</dt><dd><span data-l="fi">peliä</span><span data-l="en">games</span></dd></div>
+          <div><dt class="count" data-to="2">0</dt><dd><span data-l="fi">live-demoa</span><span data-l="en">live demos</span></dd></div>
+          <div><dt class="count" data-to="274">0</dt><dd><span data-l="fi">testiä yhdessä pelissä</span><span data-l="en">tests in one game</span></dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual reveal" id="heroStack" aria-hidden="true">
+        <figure class="shot shot-1"><img src="assets/img/aces-air-chess-4v4.webp" alt=""></figure>
+        <figure class="shot shot-2"><img src="assets/img/futsal-gameplay.webp" alt=""></figure>
+        <figure class="shot shot-3"><img src="assets/img/war-hill-hill.webp" alt=""></figure>
+        <div class="sticker">
+          <span data-l="fi">Uusin:</span><span data-l="en">Latest:</span> War Hill
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#work" aria-label="Vieritä alas"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>TypeScript</span><i>✦</i><span>Phaser</span><i>✦</i><span>Three.js</span><i>✦</i><span>React</span><i>✦</i><span>Electron</span><i>✦</i><span>Next.js</span><i>✦</i><span>Python</span><i>✦</i><span>PyTorch</span><i>✦</i><span>OpenAI</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Vitest</span><i>✦</i><span>Playwright</span><i>✦</i>
+        <span>TypeScript</span><i>✦</i><span>Phaser</span><i>✦</i><span>Three.js</span><i>✦</i><span>React</span><i>✦</i><span>Electron</span><i>✦</i><span>Next.js</span><i>✦</i><span>Python</span><i>✦</i><span>PyTorch</span><i>✦</i><span>OpenAI</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Vitest</span><i>✦</i><span>Playwright</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- FEATURED -->
+    <section class="section" id="work">
+      <header class="section-head reveal">
+        <p class="kicker">01 — <span data-l="fi">Valitut työt</span><span data-l="en">Selected work</span></p>
+        <h2><span data-l="fi">Pelit &amp; tuotteet</span><span data-l="en">Games &amp; products</span></h2>
+      </header>
+
+      <!-- WAR HILL -->
+      <article class="feature feature--warhill reveal" style="--accent:#e2552d">
+        <div class="feature-media">
+          <button class="media-main" data-gallery="warhill" data-index="0" type="button" aria-label="Avaa kuvagalleria">
+            <img src="assets/img/war-hill-hill.webp" alt="War Hill: hautausmaa kukkulalla, höyryjuna sateessa ja alokkaat laiturilla" loading="lazy">
+          </button>
+          <div class="thumbs">
+            <button data-gallery="warhill" data-index="1" type="button"><img src="assets/img/war-hill-desert.webp" alt="Aavikkotaistelu vartiotornin vieressä" loading="lazy"></button>
+            <button data-gallery="warhill" data-index="2" type="button"><img src="assets/img/war-hill-tank.webp" alt="Ryhmä panssarivaunun tulituksessa" loading="lazy"></button>
+            <button data-gallery="warhill" data-index="3" type="button"><img src="assets/img/war-hill-snow.webp" alt="Lumitehtävä mäntyjen keskellä" loading="lazy"></button>
+            <button data-gallery="warhill" data-index="4" type="button"><img src="assets/img/war-hill-night.webp" alt="Yö asemalla, kynttilät haudoilla" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="feature-body">
+          <p class="tag-row"><span class="pill pill-accent"><span data-l="fi">PC-peli</span><span data-l="en">PC game</span></span><span class="pill">2026</span></p>
+          <h3>War Hill</h3>
+          <p class="tagline">Small squads. Big trouble.</p>
+          <p>
+            <span data-l="fi">Nopea ja mustan humoristinen ryhmäräiskintä, joka ammentaa 90-luvun alun pienryhmätoimintapeleistä. Vie enintään viisi pientä sotilasta 22 lyhyeen tehtävään – ja yritä tuoda kaikki kotiin. Jokainen kaatunut saa oman ristinsä kukkulalle, eikä kukaan palaa takaisin.</span>
+            <span data-l="en">A fast, darkly funny squad shooter inspired by early-nineties small-squad action games. Take up to five tiny soldiers into 22 short missions and try to bring everybody home. Every fallen soldier gets a cross on the hill, and nobody ever comes back.</span>
+          </p>
+          <ul class="facts">
+            <li><b>22</b><span data-l="fi">tehtävää</span><span data-l="en">missions</span></li>
+            <li><b>14</b><span data-l="fi">asetta</span><span data-l="en">weapons</span></li>
+            <li><b>10</b><span data-l="fi">sotilasarvoa</span><span data-l="en">ranks</span></li>
+          </ul>
+          <p class="note">
+            <span data-l="fi">Kaikki pikseligrafiikka generoidaan skriptillä ja kaikki musiikki sekä äänet syntetisoidaan pelatessa. Pelisäännöt toimivat ilman grafiikkaa, joten botti pelaa jokaisen tehtävän läpi testeissä.</span>
+            <span data-l="en">All pixel art is generated by a script and all music and sound is synthesised while you play. The rules run headless, so a bot plays every mission in the test suite.</span>
+          </p>
+          <ul class="chips"><li>TypeScript</li><li>Phaser 3</li><li>Electron</li><li>Vite</li><li>Playwright</li></ul>
+          <div class="links">
+            <a class="btn btn-primary" href="https://github.com/janti/war-hill" target="_blank" rel="noopener"><span data-l="fi">Katso GitHubissa</span><span data-l="en">View on GitHub</span> ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- FUTSAL -->
+      <article class="feature feature--reverse reveal" style="--accent:#f2c14e">
+        <div class="feature-media">
+          <button class="media-main" data-gallery="futsal" data-index="0" type="button" aria-label="Avaa kuvagalleria">
+            <img src="assets/img/futsal-gameplay.webp" alt="Futsal Tactics World: siniset ja punaiset pelaajat parkettikentällä täyden hallin edessä" loading="lazy">
+          </button>
+          <div class="thumbs thumbs-2">
+            <button data-gallery="futsal" data-index="1" type="button"><img src="assets/img/futsal-keeper-throw.webp" alt="Maalivahti tähtää heittoa" loading="lazy"></button>
+            <button data-gallery="futsal" data-index="2" type="button"><img src="assets/img/futsal-setup.webp" alt="Ottelun asetukset" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="feature-body">
+          <p class="tag-row"><span class="pill pill-accent"><span data-l="fi">Selainpeli · 3D</span><span data-l="en">Browser game · 3D</span></span><span class="pill">2026</span></p>
+          <h3>Futsal Tactics World</h3>
+          <p class="tagline"><span data-l="fi">Arcade-nopeat kontrollit. Oikeaa futsal-taktiikkaa.</span><span data-l="en">Arcade-fast controls. Real futsal tactics.</span></p>
+          <p>
+            <span data-l="fi">Alusta asti itse rakennettu 5 vs 5 -futsalpeli. Taktinen tekoäly puolustaa timantissa, merkkaa mies miestä vastaan ja pelaa erikoistilanteet harjoiteltuina kuvioina. Kaikki pelaajat, halli, yleisö ja verkot generoidaan proseduraalisesti.</span>
+            <span data-l="en">An original 5-a-side futsal game built from scratch. A tactical AI defends in a diamond, marks man-to-man and runs rehearsed set-piece routines. Players, hall, crowd and nets are all generated procedurally.</span>
+          </p>
+          <blockquote class="coach">
+            <span data-l="fi">Suunnitellut UEFA B -lisensioitu valmentaja, jolla on kokemusta naisten Futsal-Liigasta. Rotaatiot, prässi ja tekoälyn pelinluku tulevat vuosien valmennuskokemuksesta.</span>
+            <span data-l="en">Designed by a UEFA B licensed coach with experience in the Finnish women's Futsal-Liiga. Rotations, pressing and the AI's reading of the game come from years of coaching.</span>
+          </blockquote>
+          <ul class="facts">
+            <li><b>60 Hz</b><span data-l="fi">deterministinen simulaatio</span><span data-l="en">deterministic sim</span></li>
+            <li><b>267</b><span data-l="fi">simulaatiotestiä</span><span data-l="en">sim tests</span></li>
+            <li><b>0</b><span data-l="fi">backendiä</span><span data-l="en">backends</span></li>
+          </ul>
+          <ul class="chips"><li>TypeScript</li><li>Three.js</li><li>React 19</li><li>Vite</li><li>WebGL</li></ul>
+          <div class="links">
+            <a class="btn btn-primary" href="https://github.com/janti/futsal-tactics-world" target="_blank" rel="noopener"><span data-l="fi">Katso GitHubissa</span><span data-l="en">View on GitHub</span> ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ACES -->
+      <article class="feature reveal" style="--accent:#9fb46a">
+        <div class="feature-media feature-media--tall">
+          <button class="media-main" data-gallery="aces" data-index="0" type="button" aria-label="Avaa kuvagalleria">
+            <img src="assets/img/aces-air-chess-4v4.webp" alt="Aces Over the Front: hex-kartta, haamukoneet ja tulilinjat" loading="lazy">
+          </button>
+          <div class="thumbs thumbs-1">
+            <button data-gallery="aces" data-index="1" type="button"><img src="assets/img/aces-menu.webp" alt="Aloitusvalikko: hämärän ilmataistelu rintaman yllä" loading="lazy"></button>
+          </div>
+        </div>
+        <div class="feature-body">
+          <p class="tag-row"><span class="pill pill-accent"><span data-l="fi">Selainpeli · Strategia</span><span data-l="en">Browser game · Strategy</span></span><span class="pill">2026</span></p>
+          <h3>Aces Over the Front</h3>
+          <p class="tagline"><span data-l="fi">Ilmashakkia länsirintaman yllä.</span><span data-l="en">Air chess over the Western Front.</span></p>
+          <p>
+            <span data-l="fi">Kaksi ensimmäisen maailmansodan hävittäjäosastoa vuorottelevat, yksi kone kerrallaan. Jokainen tulilinja näkyy laudalla, jokainen laukaus osuu eikä noppia ole – voitto ratkeaa ohjailemalla vastustajaa paremmin. Valitse liike napauttamalla haamukonetta: kaarto, syöksy, Immelmann…</span>
+            <span data-l="en">Two flights of WWI fighters take turns, one aircraft per move. Every gun lane is on the board, every shot hits and there are no dice – you win by out-flying the other side. Pick a manoeuvre by tapping its ghost plane: bank, dive, Immelmann…</span>
+          </p>
+          <ul class="facts">
+            <li><b>4</b><span data-l="fi">konetyyppiä</span><span data-l="en">fighter types</span></li>
+            <li><b>5</b><span data-l="fi">tekoälylentäjää</span><span data-l="en">AI pilots</span></li>
+            <li><b>5</b><span data-l="fi">lennon kampanja</span><span data-l="en">sortie campaign</span></li>
+          </ul>
+          <p class="note">
+            <span data-l="fi">Monorepo, jossa puhdas TypeScript-sääntömoottori on erotettu Phaser-esityskerroksesta. Sama tila + sama siemen + samat käskyt = sama lopputulos.</span>
+            <span data-l="en">A monorepo with a pure TypeScript rules engine split from the Phaser presentation layer. Same state + same seed + same orders = same result.</span>
+          </p>
+          <ul class="chips"><li>TypeScript</li><li>Phaser 4</li><li>Web Audio</li><li>pnpm</li><li>Vitest</li></ul>
+          <div class="links">
+            <a class="btn btn-primary" href="https://github.com/janti/aces" target="_blank" rel="noopener"><span data-l="fi">Katso GitHubissa</span><span data-l="en">View on GitHub</span> ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- NUTTI MATH -->
+      <article class="feature feature--reverse reveal" style="--accent:#ff9f43">
+        <div class="feature-media">
+          <a class="media-main media-link" href="https://nutti-math.vercel.app" target="_blank" rel="noopener" aria-label="Avaa Nutti Math -demo">
+            <img src="assets/img/nutti-math.webp" alt="Nutti Matikka: aloitusnäkymä, Nutti-orava ja Pelaa nyt -painike" loading="lazy">
+            <span class="play-badge">▶ <span data-l="fi">Kokeile livenä</span><span data-l="en">Try it live</span></span>
+          </a>
+          <div class="ops" aria-hidden="true">
+            <span>✖️</span><span>➗</span><span>➕</span><span>➖</span><span>📐</span><span>📝</span>
+          </div>
+        </div>
+        <div class="feature-body">
+          <p class="tag-row"><span class="pill pill-accent"><span data-l="fi">Oppimissovellus · AI</span><span data-l="en">Learning app · AI</span></span><span class="pill pill-live">● Live</span></p>
+          <h3>Nutti Math</h3>
+          <p class="tagline"><span data-l="fi">Opi matematiikkaa hauskan orava-kaverin kanssa.</span><span data-l="en">Learn math with a friendly squirrel.</span></p>
+          <p>
+            <span data-l="fi">Tekoälyä hyödyntävä matikkatreenari lapsille. Kertotaulut, jakolaskut, yhteen- ja vähennyslaskut, yhtälöt hedelmämuuttujilla sekä tekoälyn kirjoittamat sanatehtävät. Nutti-orava antaa vinkkejä H-näppäimellä, palautetta jokaisen kierroksen jälkeen ja tammenterhoja hyvästä suorituksesta.</span>
+            <span data-l="en">An AI-powered math trainer for kids. Times tables, division, addition, subtraction, equations with fruit variables and AI-written word problems. Nutti the squirrel gives hints on the H key, feedback after every round and acorns for good work.</span>
+          </p>
+          <blockquote class="coach coach--teacher">
+            <span data-l="fi">Opettajanäkymä näyttää oppilaskohtaisesti tarkkuuden, käytetyn ajan, vinkkien määrän ja kierroskohtaisen kehityksen. Mukana myös viisisivuinen kuvitettu tarina Nutin matematiikkaseikkailusta.</span>
+            <span data-l="en">A teacher view tracks accuracy, time, hints used and round-by-round progress per student. There is also a five-page illustrated story about Nutti's math adventure.</span>
+          </blockquote>
+          <ul class="facts">
+            <li><b>6</b><span data-l="fi">laskutyyppiä</span><span data-l="en">operations</span></li>
+            <li><b>3</b><span data-l="fi">kieltä: fi, en, sv</span><span data-l="en">languages: fi, en, sv</span></li>
+            <li><b>230+</b><span data-l="fi">käännösavainta</span><span data-l="en">translation keys</span></li>
+          </ul>
+          <ul class="chips"><li>Next.js 15</li><li>TypeScript</li><li>Tailwind CSS</li><li>OpenAI</li><li>i18n</li></ul>
+          <div class="links">
+            <a class="btn btn-primary" href="https://nutti-math.vercel.app" target="_blank" rel="noopener"><span data-l="fi">Avaa demo</span><span data-l="en">Open demo</span> ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/janti/nutti-math" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- MORE PROJECTS -->
+    <section class="section" id="more">
+      <header class="section-head reveal">
+        <p class="kicker">02 — <span data-l="fi">Lisää projekteja</span><span data-l="en">More projects</span></p>
+        <h2><span data-l="fi">Sovellukset, data &amp; tekoäly</span><span data-l="en">Apps, data &amp; AI</span></h2>
+      </header>
+
+      <div class="filters reveal" role="tablist">
+        <button class="filter is-active" data-filter="all" type="button"><span data-l="fi">Kaikki</span><span data-l="en">All</span></button>
+        <button class="filter" data-filter="game" type="button"><span data-l="fi">Pelit</span><span data-l="en">Games</span></button>
+        <button class="filter" data-filter="app" type="button"><span data-l="fi">Sovellukset</span><span data-l="en">Apps</span></button>
+        <button class="filter" data-filter="data" type="button"><span data-l="fi">Data &amp; ML</span><span data-l="en">Data &amp; ML</span></button>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal" data-cat="app" style="--c1:#5b8cff;--c2:#1b2a6b">
+          <div class="card-art"><span class="emoji">🛡️</span><span class="metric">SaaS</span></div>
+          <div class="card-body">
+            <h3>RiskFlow</h3>
+            <p>
+              <span data-l="fi">Monivuokralainen riskienhallintasovellus yrityksille: riskirekisteri, versioitu 3×3/5×5-pisteytys, toimenpiteet, dashboardit, CSV/PDF-vienti ja audit-loki. Pilottivalmis MVP 12 sprintissä.</span>
+              <span data-l="en">Multi-tenant enterprise risk management: risk register, versioned 3×3/5×5 scoring, treatments, dashboards, CSV/PDF export and audit log. A pilot-ready MVP in 12 sprints.</span>
+            </p>
+            <ul class="chips chips-sm"><li>TypeScript</li><li>Turborepo</li><li>PostgreSQL</li></ul>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/janti/risk-flow" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="game" style="--c1:#2ec4b6;--c2:#0f6b8f">
+          <div class="card-art"><span class="emoji">🚁</span><span class="live">● Live</span></div>
+          <div class="card-body">
+            <h3>Helicopter Game</h3>
+            <p>
+              <span data-l="fi">Lennä helikopterilla maailmankartan yllä ja löydä annetut maat, pääkaupungit ja kaupungit kelloa vastaan. Neljä vaikeustasoa, vihjejärjestelmä ja ennätyslista.</span>
+              <span data-l="en">Fly a helicopter over a world map and find countries, capitals and cities against the clock. Four difficulty levels, hint system and high-score list.</span>
+            </p>
+            <ul class="chips chips-sm"><li>React</li><li>Canvas</li><li>TopoJSON</li><li>FI / EN</li></ul>
+          </div>
+          <div class="card-links">
+            <a href="https://helicopter-game-liard.vercel.app" target="_blank" rel="noopener">Demo ↗</a>
+            <a href="https://github.com/janti/helicopter-game" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="data" style="--c1:#6ab04c;--c2:#1e3d2f">
+          <div class="card-art"><span class="emoji">🌳</span><span class="metric">89.6%</span></div>
+          <div class="card-body">
+            <h3><span data-l="fi">Puulajien tunnistus</span><span data-l="en">Tree Classification</span></h3>
+            <p>
+              <span data-l="fi">Siirto-oppiminen ResNet-arkkitehtuureilla 23 kaupunkipuulajin tunnistamiseen kuvista. Kuusi mallikonfiguraatiota vertailtiin – paras ResNet50-hienosäätö saavutti 89,6 % tarkkuuden.</span>
+              <span data-l="en">Transfer learning with ResNet architectures to identify 23 urban tree species from photos. Six model configurations compared – the best fine-tuned ResNet50 reached 89.6% accuracy.</span>
+            </p>
+            <ul class="chips chips-sm"><li>PyTorch</li><li>ResNet50</li><li>Jupyter</li></ul>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/janti/neural_networks" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <!-- featured games as compact cards, shown only under the Games filter -->
+        <article class="card card-mini reveal" data-cat="game" data-only-filter style="--c1:#e2552d;--c2:#3a1a10">
+          <div class="card-art card-art-img"><img src="assets/img/war-hill-title.webp" alt="" loading="lazy"></div>
+          <div class="card-body"><h3>War Hill</h3><p><span data-l="fi">Ryhmäräiskintä PC:lle</span><span data-l="en">Squad shooter for PC</span></p></div>
+          <div class="card-links"><a href="https://github.com/janti/war-hill" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+        <article class="card card-mini reveal" data-cat="game" data-only-filter style="--c1:#f2c14e;--c2:#3a2e10">
+          <div class="card-art card-art-img"><img src="assets/img/futsal-setup.webp" alt="" loading="lazy"></div>
+          <div class="card-body"><h3>Futsal Tactics World</h3><p><span data-l="fi">3D-futsal selaimessa</span><span data-l="en">3D futsal in the browser</span></p></div>
+          <div class="card-links"><a href="https://github.com/janti/futsal-tactics-world" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+        <article class="card card-mini reveal" data-cat="game" data-only-filter style="--c1:#9fb46a;--c2:#2a3318">
+          <div class="card-art card-art-img"><img src="assets/img/aces-menu.webp" alt="" loading="lazy"></div>
+          <div class="card-body"><h3>Aces Over the Front</h3><p><span data-l="fi">Vuoropohjainen ilmataistelu</span><span data-l="en">Turn-based air combat</span></p></div>
+          <div class="card-links"><a href="https://github.com/janti/aces" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <header class="section-head reveal">
+        <p class="kicker">03 — <span data-l="fi">Osaaminen</span><span data-l="en">Toolbox</span></p>
+        <h2><span data-l="fi">Millä rakennan</span><span data-l="en">What I build with</span></h2>
+      </header>
+
+      <div class="stack-grid">
+        <div class="stack-card reveal">
+          <h3><span data-l="fi">Pelit &amp; grafiikka</span><span data-l="en">Games &amp; graphics</span></h3>
+          <ul class="chips"><li>Phaser 3 / 4</li><li>Three.js</li><li>WebGL</li><li>HTML5 Canvas</li><li>Web Audio</li><li>Electron</li><li><span data-l="fi">Proseduraalinen grafiikka</span><span data-l="en">Procedural art</span></li></ul>
+        </div>
+        <div class="stack-card reveal">
+          <h3>Frontend</h3>
+          <ul class="chips"><li>TypeScript</li><li>React</li><li>Next.js</li><li>Vite</li><li>Tailwind CSS</li></ul>
+        </div>
+        <div class="stack-card reveal">
+          <h3><span data-l="fi">Backend &amp; data</span><span data-l="en">Backend &amp; data</span></h3>
+          <ul class="chips"><li>Python</li><li>PostgreSQL</li><li>Turborepo</li><li>OpenAI API</li><li>i18n</li></ul>
+        </div>
+        <div class="stack-card reveal">
+          <h3><span data-l="fi">Laatu &amp; tekoäly</span><span data-l="en">Quality &amp; AI</span></h3>
+          <ul class="chips"><li>Vitest</li><li>Playwright</li><li><span data-l="fi">Deterministiset simulaatiot</span><span data-l="en">Deterministic sims</span></li><li>PyTorch</li><li><span data-l="fi">Siirto-oppiminen</span><span data-l="en">Transfer learning</span></li></ul>
+        </div>
+      </div>
+
+      <div class="langbar reveal" aria-label="Kielet GitHub-repoissa">
+        <div class="langbar-track">
+          <span style="--w:95.8%;--c:#3178c6" title="TypeScript 95.8 %"></span>
+          <span style="--w:1.9%;--c:#e34c26" title="HTML / CSS 1.9 %"></span>
+          <span style="--w:0.9%;--c:#3572a5" title="Python 0.9 %"></span>
+          <span style="--w:0.9%;--c:#f1e05a" title="JavaScript 0.9 %"></span>
+          <span style="--w:0.5%;--c:#7fb3d5" title="PL/pgSQL 0.5 %"></span>
+        </div>
+        <ul class="langbar-legend">
+          <li><i style="--c:#3178c6"></i>TypeScript <em>95.8 %</em></li>
+          <li><i style="--c:#e34c26"></i>HTML / CSS <em>1.9 %</em></li>
+          <li><i style="--c:#3572a5"></i>Python <em>0.9 %</em></li>
+          <li><i style="--c:#f1e05a"></i>JavaScript <em>0.9 %</em></li>
+          <li><i style="--c:#7fb3d5"></i>PL/pgSQL <em>0.5 %</em></li>
+        </ul>
+        <p class="langbar-note"><span data-l="fi">Koodin osuudet kielittäin portfolion projekteissa (GitHub-tavumäärät, ilman Jupyter-muistikirjoja).</span><span data-l="en">Share of code by language across the projects in this portfolio (GitHub byte counts, excluding Jupyter notebooks).</span></p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <img src="https://avatars.githubusercontent.com/u/4688001?v=4" alt="Jani" width="460" height="460" loading="lazy">
+        </div>
+        <div class="about-copy reveal">
+          <p class="kicker">04 — <span data-l="fi">Tietoa</span><span data-l="en">About</span></p>
+          <h2><span data-l="fi">Koodia ja kenttäkokemusta.</span><span data-l="en">Code and court-side experience.</span></h2>
+          <p>
+            <span data-l="fi">Olen itsenäinen peli- ja sovelluskehittäjä Suomesta. Teen pelejä, hyödyllisiä sovelluksia ja interaktiivisia digitaalisia kokemuksia – usein aiheista, jotka tunnen itse läheltä.</span>
+            <span data-l="en">I'm an independent game and app developer from Finland. I make games, useful applications and interactive digital experiences – often about things I know first-hand.</span>
+          </p>
+          <p>
+            <span data-l="fi">Olen myös UEFA B -lisensioitu futsalvalmentaja, jolla on kokemusta naisten Futsal-Liigasta. Sama ajattelu näkyy koodissa: selkeät säännöt, toistettavat tilanteet ja paljon harjoittelua – eli testejä.</span>
+            <span data-l="en">I'm also a UEFA B licensed futsal coach with experience in the Finnish women's Futsal-Liiga. The same thinking shows in my code: clear rules, repeatable situations and lots of practice – that is, tests.</span>
+          </p>
+          <ul class="principles">
+            <li><b>01</b><span data-l="fi">Pelilogiikka erillään grafiikasta – säännöt ajetaan ja testataan ilman selainta.</span><span data-l="en">Game logic split from rendering – rules run and are tested without a browser.</span></li>
+            <li><b>02</b><span data-l="fi">Determinismi: sama siemen, sama lopputulos. Botit pelaavat pelit läpi testeissä.</span><span data-l="en">Determinism: same seed, same outcome. Bots play the games through in tests.</span></li>
+            <li><b>03</b><span data-l="fi">Itse generoitu grafiikka ja ääni – vähemmän riippuvuuksia, enemmän omaa ilmettä.</span><span data-l="en">Generated art and sound – fewer dependencies, more personality.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact reveal">
+      <h2><span data-l="fi">Tehdäänkö jotain yhdessä?</span><span data-l="en">Let's make something.</span></h2>
+      <p><span data-l="fi">Uusimmat projektit ja koodi löytyvät GitHubista.</span><span data-l="en">The latest projects and code live on GitHub.</span></p>
+      <a class="btn btn-primary btn-big" href="https://github.com/janti" target="_blank" rel="noopener">github.com/janti ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> Jani</span>
+    <span><span data-l="fi">Tehty käsin – HTML, CSS &amp; JS.</span><span data-l="en">Handmade – HTML, CSS &amp; JS.</span></span>
+    <a href="#top">↑ <span data-l="fi">Ylös</span><span data-l="en">Top</span></a>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Kuvagalleria" hidden>
+    <button class="lb-close" type="button" aria-label="Sulje">✕</button>
+    <button class="lb-prev" type="button" aria-label="Edellinen">‹</button>
+    <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-next" type="button" aria-label="Seuraava">›</button>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
