@@ -81,21 +81,6 @@
     }, { passive: true });
   }
 
-  /* ---------- filters ---------- */
-  const grid = document.querySelector(".grid");
-  document.querySelectorAll(".filter").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const f = btn.dataset.filter;
-      document.querySelectorAll(".filter").forEach((b) => b.classList.toggle("is-active", b === btn));
-      grid.classList.toggle("filter-game", f === "game");
-      grid.querySelectorAll(".card").forEach((card) => {
-        const show = f === "all" || card.dataset.cat === f;
-        card.classList.toggle("is-hidden", !show);
-        if (show) card.classList.add("is-in");
-      });
-    });
-  });
-
   /* ---------- lightbox ---------- */
   const galleries = {};
   document.querySelectorAll("[data-gallery]").forEach((btn) => {

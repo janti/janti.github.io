@@ -370,7 +370,8 @@ h2 { font-size: clamp(36px, 5vw, 64px); line-height: 1.02; font-weight: 800; }
 }
 .chips-sm { margin: 0; }
 .chips-sm li { font-size: 12px; padding: 6px 9px; }
-.links { display: flex; gap: 12px; flex-wrap: wrap; }
+.links { display: flex; gap: 12px 18px; flex-wrap: wrap; align-items: center; }
+.private-note { font: 500 13px/1.3 var(--f-mono); color: var(--muted); }
 
 /* app screenshots: keep the top of the UI visible */
 .feature--app .media-main img, .feature--app .thumbs img { object-position: top left; }
